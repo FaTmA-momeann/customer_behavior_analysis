@@ -1,5 +1,5 @@
 # customer_behavior_analysis
-📌 Project Overview
+📌## Project Overview
 
 This project presents an end-to-end data analytics workflow focused on understanding customer shopping behavior, purchasing patterns, and sales performance.
 
@@ -7,7 +7,7 @@ The objective is to transform raw customer shopping data into meaningful busines
 
 The project covers data preparation, exploratory data analysis, SQL-based business analysis, and interactive dashboard development to support data-driven decision-making.
 
-🎯 Business Objectives
+🎯## Business Objectives
 
 The analysis aims to answer key business questions:
 
@@ -27,9 +27,9 @@ Which products are most frequently purchased within each category?
 
 How can customers be segmented based on their previous purchases?
 
-🔍 Project Workflow
+🔍## Project Workflow
 
-1. Data Loading & Exploration – Python
+1.### Data Loading & Exploration – Python
 
 Loaded the customer shopping dataset into Python using Pandas.
 
@@ -45,7 +45,7 @@ Missing values and duplicate records.
 
 Data distributions and relationships.
 
-2. Data Cleaning & EDA – Python
+2.### Data Cleaning & EDA – Python
 
 Prepared the dataset for analysis by:
 
@@ -61,7 +61,7 @@ Performing Exploratory Data Analysis (EDA).
 
 Exploring customer demographics, purchasing patterns, and product performance.
 
-3. SQL Business Analysis – PostgreSQL
+3.### SQL Business Analysis – PostgreSQL
 
 Imported the cleaned dataset into PostgreSQL and performed SQL-based analysis to answer business questions.
 
@@ -105,7 +105,7 @@ Repeat purchasing behavior.
 
 Revenue analysis by age group.
 
-4. Interactive Dashboard – Power BI
+4.### Interactive Dashboard – Power BI
 
 Developed an interactive Power BI dashboard to present key metrics and customer shopping insights.
 
@@ -135,7 +135,7 @@ Customer behavior across different segments.
 
 Filtering by relevant customer and shopping attributes.
 
-📊 Key Findings
+📊## Key Findings
 
 The dashboard highlights several customer shopping patterns:
 
@@ -149,7 +149,7 @@ Non-subscribers represent approximately 73% of customers, while subscribers repr
 
 These metrics provide an overview of customer purchasing behavior and subscription distribution.
 
-💡 Business Value
+💡## Business Value
 
 This analysis demonstrates how raw transactional data can be transformed into actionable insights to help businesses:
 
