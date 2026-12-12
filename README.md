@@ -164,4 +164,4 @@ Understand the relationship between discounts and purchasing decisions.
 Identify customer segments for targeted marketing strategies.
 
 Support data-driven business decisions.
-<img width="1200" height="655" alt="image" src="https://github.com/user-attachments/assets/3095bb03-bbbc-46df-9736-6d8434c6eb22" />
+<img width="1200" height="655" alt="Screenshot 2026-12-12 230305" src="https://github.com/user-attachments/assets/025c23c4-82a4-475f-a738-b974f1fa6276" />
