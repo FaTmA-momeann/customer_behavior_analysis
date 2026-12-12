@@ -1,5 +1,5 @@
 # customer_behavior_analysis
-📌## Project Overview
+## 📌 Project Overview
 
 This project presents an end-to-end data analytics workflow focused on understanding customer shopping behavior, purchasing patterns, and sales performance.
 
